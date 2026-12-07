@@ -1,0 +1,31 @@
+﻿<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path android:pathData="M24,24m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0" android:fillColor="#223A5C"/>
+
+    <!-- sparkle -->
+    <path android:pathData="M34.5,11 L35.8,14 L39,15.3 L35.8,16.6 L34.5,19.8 L33.2,16.6 L30,15.3 L33.2,14 Z" android:fillColor="#7FD3FF" android:fillAlpha="0.9"/>
+    <path android:pathData="M13.5,28.5 L14.5,30.8 L16.8,31.8 L14.5,32.8 L13.5,35.1 L12.5,32.8 L10.2,31.8 L12.5,30.8 Z" android:fillColor="#7FD3FF" android:fillAlpha="0.6"/>
+
+    <!-- trophy -->
+    <path
+        android:pathData="M16.5,14.5 L31.5,14.5 L30.5,28.5 C30,33 27.8,35.5 24,36.5 C20.2,35.5 18,33 17.5,28.5 Z"
+        android:fillColor="#F3C24F"
+        android:strokeColor="#D19A1F"
+        android:strokeWidth="1"/>
+    <!-- cup inner highlight -->
+    <path android:pathData="M19,16.5 L25,16.5 C24.2,20 24,24 24.5,30.5 C22.2,29.8 20.5,28 20,25 Z" android:fillColor="#FFE38A" android:fillAlpha="0.55"/>
+
+    <!-- handles -->
+    <path android:pathData="M16.8,17 L14,17 C12.6,17 11.5,18.2 11.5,19.8 C11.5,22.8 13.5,25 16.8,26.2" android:strokeWidth="1.6" android:fillColor="#00000000" android:strokeColor="#F3C24F" android:strokeLineCap="round"/>
+    <path android:pathData="M31.2,17 L34,17 C35.4,17 36.5,18.2 36.5,19.8 C36.5,22.8 34.5,25 31.2,26.2" android:strokeWidth="1.6" android:fillColor="#00000000" android:strokeColor="#F3C24F" android:strokeLineCap="round"/>
+
+    <!-- base -->
+    <path android:pathData="M21.5,36.2 L26.5,36.2 L27.8,39.2 L20.2,39.2 Z" android:fillColor="#D9A83A"/>
+    <path android:pathData="M18.5,39.2 L29.5,39.2 L29.5,41.2 L18.5,41.2 Z" android:fillColor="#F3C24F" android:strokeColor="#D19A1F" android:strokeWidth="0.8"/>
+
+    <!-- star -->
+    <path android:pathData="M24,19.2 L25.5,22.6 L29.2,22.9 L26.3,25.3 L27.2,28.9 L24,26.8 L20.8,28.9 L21.7,25.3 L18.8,22.9 L22.5,22.6 Z" android:fillColor="#FFF3B8"/>
+</vector>

@@ -1,0 +1,62 @@
+﻿<resources>
+    <string name="app_name">Сапёр</string>
+    <string name="menu_title">САПЁР</string>
+    <string name="menu_subtitle">Классическая игра на логику</string>
+    <string name="menu_difficulty_label">ТЕКУЩАЯ СЛОЖНОСТЬ</string>
+    <string name="start_game">Начать игру</string>
+    <string name="settings">Настройки</string>
+    <string name="rules">Правила</string>
+    <string name="about_author">Об авторе</string>
+    <string name="current_difficulty">Сложность: %1$s — %2$s</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="settings_subtitle">Выберите сложность для новой игры</string>
+    <string name="settings_difficulty_title">СЛОЖНОСТЬ</string>
+    <string name="settings_difficulty_hint">Количество мин и размер поля влияют на сложность игры</string>
+    <string name="difficulty_beginner_option">Новичок\n9 × 9 • 10 мин</string>
+    <string name="difficulty_intermediate_option">Любитель\n16 × 16 • 40 мин</string>
+    <string name="difficulty_expert_option">Профи\n16 × 30 • 99 мин</string>
+    <string name="settings_save">Сохранить</string>
+    <string name="settings_saved">Настройки сохранены</string>
+
+    <string name="rules_title">Правила игры</string>
+    <string name="rules_subtitle">Всё, что нужно знать перед стартом</string>
+    <string name="rules_goal_title">Цель игры</string>
+    <string name="rules_goal_text">Откройте все безопасные клетки на поле и не подорвитесь на мине. Для победы не обязательно отмечать все мины флажками — важно открыть все клетки без мин.</string>
+    <string name="rules_how_title">Как играть</string>
+    <string name="rules_how_text">Нажмите на клетку, чтобы открыть её. Если внутри мины нет, появится число — оно показывает, сколько мин находится в 8 соседних клетках вокруг.</string>
+    <string name="rules_flag_title">Флажки и лопата</string>
+    <string name="rules_flag_text">Используйте режим флажка, чтобы отметить подозрительные клетки и не открыть их случайно. Режим лопаты возвращает обычное открытие клеток. Переключать режимы можно кнопками под полем.</string>
+    <string name="rules_numbers_title">Числа и пустые клетки</string>
+    <string name="rules_numbers_text">Если открыть клетку с цифрой 0 (пустую), соседние безопасные области откроются автоматически. Анализируйте числа, чтобы вычислить, где спрятаны мины.</string>
+    <string name="rules_win_title">Победа и поражение</string>
+    <string name="rules_win_text">Вы проигрываете, если открыли клетку с миной. Вы выигрываете, когда открыты все безопасные клетки. После окончания игры можно сразу начать заново кнопкой со смайликом.</string>
+
+    <string name="author_title">Об авторе</string>
+    <string name="author_subtitle">Информация о проекте</string>
+    <string name="author_project_text">Индивидуальный проект на тему «Игра "Сапёр"» по дисциплине «МДК.01.03. Разработка мобильных приложений».\n\nПроект подготовил студент Фатеева Варвара Андреевна группы 404-ИС-23.\n\nРуководитель проекта Кусков Фёдор Витальевич.</string>
+    <string name="author_role">Студент-разработчик</string>
+    <string name="author_name">Фатеева Варвара Андреевна</string>
+    <string name="author_group">Группа 404-ИС-23</string>
+    <string name="author_back">Назад</string>
+
+    <string name="counter_placeholder">000</string>
+    <string name="status_beginner">НОВИЧОК</string>
+    <string name="status_flag_prompt">Режим флажка: отметьте мину</string>
+    <string name="status_shovel_prompt">Режим лопаты: открывайте клетки</string>
+    <string name="status_win">ПОБЕДА!</string>
+    <string name="status_lose">ВЗРЫВ! ПОРАЖЕНИЕ</string>
+    <string name="status_progress_saved">Прогресс сохранён</string>
+    <string name="status_progress_restored">Прогресс восстановлен</string>
+    <string name="stats_format">Победы: %1$d • Поражения: %2$d • Рекорд: %3$s</string>
+    <string name="stats_no_record">—</string>
+    <string name="record_title">Новый рекорд!</string>
+    <string name="record_message">Вы прошли уровень «%1$s» за %2$d с.\nПредыдущий рекорд: %3$s.\n\nСтатистика: победы — %4$d, поражения — %5$d.</string>
+    <string name="record_message_first">Вы прошли уровень «%1$s» за %2$d с.\nЭто ваш первый рекорд на этом уровне!\n\nСтатистика: победы — %3$d, поражения — %4$d.</string>
+    <string name="cd_bomb">Бомба</string>
+    <string name="cd_restart">Перезапустить игру</string>
+    <string name="cd_flag">Режим флажка</string>
+    <string name="cd_shovel">Лопата</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_author_photo">Фото автора</string>
+</resources>

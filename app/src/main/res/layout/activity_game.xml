@@ -1,0 +1,146 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#252B34"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="8dp">
+
+    <!-- Верхняя панель -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="8dp"
+        android:background="@drawable/game_panel">
+
+        <!-- Счётчик мин -->
+        <TextView
+            android:id="@+id/tvMines"
+            android:layout_width="82dp"
+            android:layout_height="46dp"
+            android:gravity="center"
+            android:background="#151A20"
+            android:text="@string/counter_placeholder"
+            android:textColor="#FF2525"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:fontFamily="monospace" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <!-- Перезапуск -->
+        <ImageButton
+            android:id="@+id/btnRestart"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/tile_closed"
+            android:padding="6dp"
+            android:src="@drawable/ic_smile"
+            android:scaleType="fitCenter"
+            android:contentDescription="@string/cd_restart"
+            android:stateListAnimator="@animator/press_scale"
+            android:pivotX="50%"
+            android:pivotY="50%" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <!-- Таймер -->
+        <TextView
+            android:id="@+id/tvTimer"
+            android:layout_width="82dp"
+            android:layout_height="46dp"
+            android:gravity="center"
+            android:background="#151A20"
+            android:text="@string/counter_placeholder"
+            android:textColor="#FF2525"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:fontFamily="monospace" />
+
+    </LinearLayout>
+
+    <!-- Статус игры -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:gravity="center"
+        android:text="@string/status_beginner"
+        android:textColor="#C5D0DF"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.12" />
+
+    <!-- Статистика -->
+    <TextView
+        android:id="@+id/tvStats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingBottom="6dp"
+        android:text="@string/stats_format"
+        android:textColor="#8FA2BA"
+        android:textSize="12sp" />
+
+    <!-- Игровое поле -->
+    <com.example.lr6_sapper.view.MinesweeperBoardView
+        android:id="@+id/gameBoard"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Панель режимов -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@drawable/game_panel"
+        android:padding="6dp">
+
+        <ImageButton
+            android:id="@+id/btnFlag"
+            android:layout_width="58dp"
+            android:layout_height="54dp"
+            android:background="@drawable/tile_closed"
+            android:src="@drawable/ic_flag"
+            android:padding="9dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="@string/cd_flag"
+            android:stateListAnimator="@animator/press_scale"
+            android:pivotX="50%"
+            android:pivotY="50%" />
+
+        <Space
+            android:layout_width="35dp"
+            android:layout_height="1dp" />
+
+        <ImageButton
+            android:id="@+id/btnShovel"
+            android:layout_width="58dp"
+            android:layout_height="54dp"
+            android:background="@drawable/tile_closed"
+            android:src="@drawable/ic_shovel"
+            android:padding="9dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="@string/cd_shovel"
+            android:stateListAnimator="@animator/press_scale"
+            android:pivotX="50%"
+            android:pivotY="50%" />
+
+    </LinearLayout>
+
+</LinearLayout>
